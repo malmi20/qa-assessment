@@ -9,7 +9,7 @@ describe('QA Assessment - eight25media.com Tests', () => {
   });
 
   it('2. Navigation Test - Click "Work" and verify "Our Work" text', () => {
-    cy.contains('a.mega-menu-link', 'Work').click();
+    cy.contains('a.mega-menu-link', 'Work').click({ force: true });
     cy.get('h1').should('contain.text', 'Our Work');
   });
 
